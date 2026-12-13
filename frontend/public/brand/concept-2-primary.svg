@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 48" fill="none">
+  <!-- Concept 2: Neural Node R -->
+  <path d="M8 8H24C30.6 8 35 12.2 35 18C35 22.8 31.8 26.4 27 27.6L35.5 40H27.5L20 28.5H14.5V40H8V8ZM14.5 14V22.5H23.5C26.5 22.5 28.3 20.8 28.3 18.2C28.3 15.7 26.5 14 23.5 14H14.5Z" fill="#0F2942"/>
+  <!-- Single AI Intelligence Node -->
+  <circle cx="36" cy="12" r="3.5" fill="#0D9488"/>
+  <text x="50" y="31" font-family="Inter, -apple-system, BlinkMacSystemFont, sans-serif" font-size="22" font-weight="700" letter-spacing="-0.03em" fill="#0F2942">Rish<tspan fill="#0D9488">Health</tspan></text>
+</svg>

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 96" fill="none">
+  <!-- Primary Stacked Logo: Symbol + RishHealth -->
+  <rect x="74" y="10" width="7" height="32" rx="2" fill="#0F2942"/>
+  <path d="M84 10H92.5C98.85 10 103 14.15 103 20C103 25.85 98.85 30 92.5 30H84V23.5H92C94.76 23.5 96.5 22.1 96.5 20C96.5 17.9 94.76 16.5 92 16.5H84V10Z" fill="#0D9488"/>
+  <path d="M88.5 30L98.5 42H106.5L95.5 29.2L88.5 30Z" fill="#0F2942"/>
+  <text x="90" y="74" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, sans-serif" font-size="24" font-weight="700" letter-spacing="-0.03em" fill="#0F2942">Rish<tspan fill="#0D9488">Health</tspan></text>
+</svg>

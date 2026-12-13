@@ -1,0 +1,32 @@
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+**/.env
+**/.env.*
+!**/.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+
+# Next.js
+node_modules/
+.next/
+out/
+
+# Local databases
+*.db
+*.sqlite
+*.sqlite3
+
+# System files
+.DS_Store
+
+# Logs
+*.log
+/backend/AQ.Ab8RN6KjeQxQ7--meUJaBA7tJyzwfK7zj1WoWs2Zq8qswLd2WTg
+
+/backend/AQ.Ab8RN6KjeQxQ7--meUJaBA7tJyzwfK7zj1WoWs2Zq8qswLd2WTg
