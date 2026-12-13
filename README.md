@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # RishHealth — AI-Powered Hospital Intelligence & Automation Platform (India MVP)
 
 RishHealth is a production-minded healthcare SaaS MVP built for Indian hospitals, clinics, and diagnostic centres. It combines **clinical decision support** (doctor-facing intelligence) with **hospital administrative automation** (reception, scheduling, referrals, OCR documents, INR billing, and analytics).
@@ -70,3 +71,7 @@ PYTHONPATH=. ./venv/bin/pytest -v
 ```bash
 docker compose up --build
 ```
+=======
+# rishhealth
+AI-powered hospital management and intelligence platform
+>>>>>>> 06fc9ce263408a0d89ef5e2e93663fee05aa9a4f
